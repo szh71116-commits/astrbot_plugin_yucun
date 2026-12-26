@@ -1,0 +1,72 @@
+{
+  "admins_id": {
+    "description": "管理员QQ号列表",
+    "hint": "管理员拥有所有权限，每行一个QQ号",
+    "type": "list",
+    "default": []
+  },
+  "low_balance_threshold": {
+    "description": "预存不足提醒阈值",
+    "hint": "扣预存后预存低于此值时自动提醒",
+    "type": "int",
+    "default": 5
+  },
+  "gift_rules": {
+    "description": "赠送规则",
+    "hint": "存入指定金额赠送额外预存，每行一条，格式：存入金额 赠送金额\n例：100 20 表示存100送20",
+    "type": "list",
+    "default": [
+      "100 20",
+      "200 50",
+      "500 150"
+    ]
+  },
+  "notice_text": {
+    "description": "用前须知内容",
+    "hint": "发送「用前须知」时展示的内容，可自由修改，每行一条",
+    "type": "text",
+    "default": "【用前须知】\n1. 本系统为预存管理系统，请在群内使用。\n2. 首次使用请先由管理员发送「绑定群 群号」绑定当前群。\n3. 绑定后需管理员授权（授权群/授权一个月/授权一年）方可使用。\n4. 发送「菜单」或「帮助」查看功能列表。\n5. 如有问题请联系管理员。"
+  },
+  "menu_text": {
+    "description": "自定义菜单内容",
+    "hint": "发送「菜单」时展示的内容，留空则使用内置默认菜单。可自由修改，每行一条",
+    "type": "text",
+    "default": ""
+  },
+  "sign_points": {
+    "description": "签到积分",
+    "hint": "每次签到获得的积分，默认5",
+    "type": "int",
+    "default": 5
+  },
+  "consume_points_ratio": {
+    "description": "消费积分比例",
+    "hint": "每消费1元获得的积分，默认1（消费1元=1积分）",
+    "type": "int",
+    "default": 1
+  },
+  "auto_clean_days": {
+    "description": "授权过期自动清理天数",
+    "hint": "群授权过期超过此天数仍未续费，自动清理该群数据（0=关闭）",
+    "type": "int",
+    "default": 30
+  },
+  "card_code_length": {
+    "description": "卡密位数",
+    "hint": "生成卡密的长度（4~64位），默认12",
+    "type": "int",
+    "default": 12
+  },
+  "status_template": {
+    "description": "运行状态模板",
+    "hint": "发送「运行状态」显示的内容。可用变量：{status}=连接状态 {uptime}=运行时长 {users}=累计使用用户 {unit}=本群单位\n例：连接状态：{status}\\n运行时长：{uptime}",
+    "type": "text",
+    "default": "连接状态：{status}\n运行时长：{uptime}"
+  },
+  "max_agents": {
+    "description": "每群代理上限",
+    "hint": "单个群最多能添加几个代理；填 0 表示不限制，默认 5",
+    "type": "int",
+    "default": 5
+  }
+}
